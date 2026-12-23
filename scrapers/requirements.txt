@@ -6,7 +6,7 @@ openpyxl==3.1.2
 xlrd==2.0.1
 
 # HTTP
-requests==2.31.0
+requests==2.33.0
 
 # HTML parsing (Wolt scraper)
 beautifulsoup4==4.12.3
